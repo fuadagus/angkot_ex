@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Leaflet CSS imports */
+@import 'leaflet/dist/leaflet.css';
+
+body{
+  color: #000000;
+  padding: 0;
+  margin: 0;
+}
+
+/* Ensure Leaflet map containers work properly */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Fix for Leaflet marker icons */
+.leaflet-marker-icon {
+  margin-left: -12px !important;
+  margin-top: -41px !important;
+}
